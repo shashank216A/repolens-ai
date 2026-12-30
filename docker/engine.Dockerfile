@@ -9,6 +9,7 @@ RUN pip install --no-cache-dir \
     "radon>=5.0.0" \
     "bandit>=1.7.0" \
     "pydantic>=2.7.0" \
+    "psycopg2-binary>=2.9.9" \
     "tree-sitter>=0.20.0" \
     "tree-sitter-python>=0.20.0" \
     "tree-sitter-javascript>=0.20.0"
