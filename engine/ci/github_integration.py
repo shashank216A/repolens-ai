@@ -604,7 +604,7 @@ async def run_pr_workflow(
         
         # Analyze complexity delta
         base_complexity = pr.get("base", {}).get("repository", {}).get("open_issues_count", 0)
-        head_complexity = pr.get("head", {}).get "repository", {}).get("open_issues_count", 0)
+        head_complexity = pr.get("head", {}).get("repository", {}).get("open_issues_count", 0)
         complexity_delta = head_complexity - base_complexity
         
         # Resolve reviewers
